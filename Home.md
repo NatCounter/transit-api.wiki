@@ -6,8 +6,8 @@ Transit provides the following:
 * A "Type" class made for representing your mod's <energy, fluid, item> transport stack.
 * A set of functions within the type which allow for easy conversion between types using the same objects.
 * A type registry for easy searching.
-* Some pre-defined registries: ENERGY, FLUID, ITEM, and MAGIC
-* Some pre-defined types: TFluid, TItem, TMagic
+* Some pre-defined registries: ENERGY, FLUID, ITEM, and MANA
+* Some pre-defined types: TFluid, TItem, TMana
 * ...And more!
 
 The rest of the wiki will explain how to use and implement basic type conversion and pipe systems based on transit.
