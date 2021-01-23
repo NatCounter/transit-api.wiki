@@ -55,8 +55,14 @@ Which would produce a type with name "MinecraftTesla" and group "ENERGY".
 ---
 # Groups
 
+`package net.cshift.transit.type.group`
+
 Transit uses a registry system as a way to group types.  To register a type in one of the simple groups, import `net.cshift.transit.type.group.simple.SimpleGroups` and use one of the provided groups to add a type.
 
 To add the sample type to the registry, simply call `SimpleGroups.ENERGY_GROUP.addType(MJ)`.
 
-TODO: Fill out section with how to add new groups
+TypeGroups need not be extended, but you may if you must. The constructor `TypeGroup(Type<B> base)` creates the group using the base group's `groupID` as the group name.  Types may be added to multiple groups as long as the object of transmission is the same.  Groups can also convert packets, but this is deprecated in favor of direct type conversions due to overhead.
+
+A group can be added to the registry by using `GroupRegistry.addGroup(TypeGroup<?> group)`.
+
+Adding types to groups isn't strictly necessary and may be deprecated in the future, but it's fine for now.
