@@ -52,7 +52,9 @@ This would be enough as a simple example, but the modder would then have to crea
 `public static final MinecraftTesla<Number> MT = new MinecraftTesla<Number>("MinecraftTesla", "ENERGY")`
 
 Which would produce a type with name "MinecraftTesla" and group "ENERGY".
----
+
+***
+
 # Groups
 
 `package net.cshift.transit.type.group`
