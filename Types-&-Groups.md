@@ -1,5 +1,7 @@
 # Types
 
+`package net.cshift.transit.type`
+
 At the core of Transit is it's type system.  It is one of the only things required to interact with when implementing this mod into your own.
 
 "Type" can be a little misleading, it's more like "Format".  The format of MJ vs RF or the format that AE2 uses for it's items vs the format EnderIO uses for it's item pipes would be good examples.  All types in the same group are representations of the same thing.
