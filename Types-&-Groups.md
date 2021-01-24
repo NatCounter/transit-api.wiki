@@ -20,7 +20,7 @@ Here are the methods available to you:
 * `convertTo` - converts between two types using the base as an intermediate
 * `getType()` - returns the type's name
 * `getGroup()` - returns the type's default group
-* `toString()` - returns `<typename>:<groupname>`
+* `toString()` - returns `<groupID>:<typeID>`
 
 What you can override:
 * `toBase(T data, String group)`
