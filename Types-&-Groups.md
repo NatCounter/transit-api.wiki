@@ -17,7 +17,6 @@ Here are the methods available to you:
   * Item (TItem) for "ITEM"
   * Fluid (TFluid) for "FLUID"
 * `fromBase` - formats data in the type's format from the base format
-* `packetFromBase` - same as last, but returns a packet
 * `convertFrom` - converts between two types using the base as an intermediate
 * `convertTo` - converts between two types using the base as an intermediate
 * `getType()` - returns the type's name
