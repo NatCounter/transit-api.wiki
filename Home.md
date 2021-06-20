@@ -8,13 +8,14 @@ Transit provides the following:
 * A type registry for easy searching.
 * Some pre-defined registries: ENERGY, FLUID, ITEM, and MANA
 * Some pre-defined types: TFluid, TItem, TMana
+* "Pools" to represent different separated reserviours of information/transport stacks
 * ...And more!
 
 The rest of the wiki will explain how to use and implement basic type conversion and pipe systems based on transit.
 
 What transit does not do:
 
-Transit is a small library, and it makes no assumptions on how you wish to transport these quantities _internally_, only about how quantities are exchanged _between mods_.  Indeed, you can implement transit very lightly without touching such classes as "AbstractSystem" or "AbstractProviderNode".  As long as your pipes/machines/whatever use the "IAcceptorNode" and "IProviderNode" interfaces, any other mod using this library will be able to communicate with yours.
+Transit is a small library, and it makes no assumptions on how you wish to transport these quantities _internally_, only about how quantities are exchanged _between mods_.  Indeed, you can implement transit very lightly without touching such classes as "ISystem" or "AbstractProviderNode".  As long as your pipes/machines/whatever use the "INode" interface, any other mod using this library will be able to communicate with yours.
 
 On the other hand, a full-scale implementation using all of transit may wish to internally use an "ISystem" or such for the transport within the mod.  Feel free to do so.
 
