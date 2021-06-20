@@ -20,4 +20,5 @@ Transit is a small library, and it makes no assumptions on how you wish to trans
 On the other hand, a full-scale implementation using all of transit may wish to internally use an "ISystem" or such for the transport within the mod.  Feel free to do so.
 
 Happy modding,
-Kyle
+
+-Kyle
